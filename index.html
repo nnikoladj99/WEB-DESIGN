@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web design 2025 Nikola  </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    
+</head>
+<body>
+    <div class="main">
+        <div class="navbar">
+            <div class="icon">
+                <h2 class="logo">PROTEIN</h2>
+            </div>
+
+            <div class="menu">
+                <ul>
+                    <li><a href="#" >HOME</a></li>
+                    <li><a href="#" >ABOUT</a></li>
+                    <li><a href="#" >SERVICE</a></li>
+                    <li><a href="#" >DESIGN</a></li>
+                    <li><a href="#" >CONTACT</a></li>
+                </ul>
+            </div>
+
+            <div class="search"></div>
+
+            <input type="search" class="srch" placeholder="type to search"></input>
+            <button class="btn">search</button>
+        
+            <div class="padajuci">
+            <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="text-section">
+                <h1><span>Crafting Sleek, Powerful </span>&
+                   <span> User-friendly </span>websites that will introduce proteins in your life</h1>
+                    <p class="par">Protein is a vital nutrient made of amino acids that helps the body grow, repair cells, and perform essential functions like building muscle and fighting infections. It is found in foods like meat, eggs, dairy, legumes, and nuts, and is broken down by the body to be used for energy or to build its own proteins, enzymes, hormones, and antibodies.
+
+                    </p>
+                <button class="cn"><a href="#">Lets Create</a></button>
+            </div>
+        </div>
+
+        <div class="form">
+            <h2>LOGIN <i class="fa-regular fa-user"></i></h2>
+            <input type="email" placeholder="Enter email here">
+            <input type="password" placeholder="Enter Password here">
+            <button class="btnn"> <a href="#">LOGIN</a></button>
+            
+            <p class="link">Dont have an account? <a href="#">Sign up</a>here</p>
+            <p class="liw">Log in with</p>
+            <div class="icons">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-google-plus"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+
+    </div>
+    
+
+    
+
+    <script>
+        const padajuci = document.querySelector('.padajuci');
+        const menu = document.querySelector('.menu ul');
+
+        padajuci.addEventListener('click', ()=>{
+
+        menu.classList.toggle('active');
+
+        });
+    </script>
+</body>
+</html>
